@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#0ea5a4" />
+      <stop offset="1" stop-color="#38bdf8" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="#071023" />
+  <rect x="60" y="60" width="1080" height="680" rx="16" fill="url(#g)" opacity="0.12" />
+  <g transform="translate(140,120)">
+    <rect width="560" height="560" rx="12" fill="#0b1220" stroke="#0e2230" />
+    <text x="280" y="290" fill="#9fb7c9" font-size="28" text-anchor="middle" font-family="sans-serif">Twoje zdjęcie tutaj</text>
+  </g>
+</svg>

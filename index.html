@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Przykadlowa strona</title>
+    <meta name="description" content="przykładowa strona" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-grid">
+        <a class="brand" href="#">Bartosz Nowaykowski</a>
+        <nav class="main-nav">
+          <a href="#about">a</a>
+          <a href="#portfolio">b</a>
+          <a href="#services">c</a>
+          <a href="#contact">d</a>
+        </nav>
+        <button class="hamburger" aria-label="menu">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <h1 class="reveal">To przykladowy napis <span class="accent">fajny napis</span></h1>
+            <p class="lead reveal delay">Tutaj moze byc jakis opis strony albo portfolio lub opis jak fajnym sie jest.</p>
+            <div class="hero-actions reveal delay-lg">
+              <a class="btn primary" href="#portfolio">Zobacz co dalej</a>
+              <a class="btn ghost" href="#contact">Skontaktuj się (przyklad)</a>
+            </div>
+          </div>
+          <div class="hero-media reveal delay-2">
+            <div class="photo-frame">
+              <!-- SVG placeholder -->
+              <img src="assets/img/photo-placeholder.svg" alt="Zdjęcie profilowe" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="container">
+          <h2>Przykladowy naglowek</h2>
+          <div class="about-grid">
+            <p>Tutaj moze byc rowniez bardzo ciekawy opis strony lub osoby, o ktorej ona jest</p>
+            <ul class="skills">
+              <li>tutaj tez fajny tekst</li>
+              <li>nawet bardzo</li>
+              <li>elegancki</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="portfolio" id="portfolio">
+        <div class="container">
+          <h2>zdjecia ciekawe mozna tu dac, a ja dalem jakies losowe</h2>
+          <div class="portfolio-controls">
+            <input id="search" placeholder="Przycisk do wyszukiwania zdjec" />
+            <div class="filters">
+              <button class="filter active" data-filter="*">Wszystkie</button>
+              <button class="filter" data-filter="web">Web</button>
+              <button class="filter" data-filter="branding">Branding</button>
+              <button class="filter" data-filter="illustration">Ilustracje</button>
+            </div>
+          </div>
+
+          <div class="grid" id="projects">
+            <!-- Project cards -->
+            <article class="card" data-category="web">
+              <img src="assets/img/project-1.svg" alt="Projekt 1" />
+              <div class="card-body">
+                <h3>Strona firmowa</h3>
+                <p class="muted">Web • UI/UX</p>
+              </div>
+            </article>
+
+            <article class="card" data-category="branding">
+              <img src="assets/img/project-2.svg" alt="Projekt 2" />
+              <div class="card-body">
+                <h3>Identyfikacja wizualna</h3>
+                <p class="muted">Branding • Logo</p>
+              </div>
+            </article>
+
+            <article class="card" data-category="illustration">
+              <img src="assets/img/project-3.svg" alt="Projekt 3" />
+              <div class="card-body">
+                <h3>Ilustracje koncepcyjne</h3>
+                <p class="muted">Ilustracja • Concept</p>
+              </div>
+            </article>
+
+            <article class="card" data-category="web">
+              <img src="assets/img/project-4.svg" alt="Projekt 4" />
+              <div class="card-body">
+                <h3>Sklep internetowy</h3>
+                <p class="muted">E-commerce • Front-end</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="services" id="services">
+        <div class="container">
+          <h2>Przykladowy naglowek, ktory moze zostac wykorzystany do np. pokazania uslug</h2>
+          <div class="services-grid">
+            <div class="service reveal">
+              <h3>usluga 1</h3>
+              <p>losowy tekst</p>
+            </div>
+            <div class="service reveal delay">
+              <h3>usluga 2</h3>
+              <p>losowy tekst 2</p>
+            </div>
+            <div class="service reveal delay-2">
+              <h3>usluga 3</h3>
+              <p>losowy tekst 3</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="container">
+          <h2>naglowek do kontaktu</h2>
+          <p>Masz pomysl? Napisz:</p>
+          <form class="contact-form" onsubmit="return false;">
+            <input placeholder="Imię i nazwisko" required />
+            <input placeholder="Email" type="email" required />
+            <textarea placeholder="Wiadomość" rows="5" required></textarea>
+            <div class="form-actions">
+              <button class="btn primary">Wyślij</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <p>© 2025 Bartosz nowaykowski — przykladowa strona. Wszystkie prawa zastrzezone.</p>
+        <div class="socials">
+          <a href="#">Behance</a>
+          <a href="#">Dribbble</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
